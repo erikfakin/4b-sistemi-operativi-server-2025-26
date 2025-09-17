@@ -1,0 +1,12 @@
+Esercizio 1.
+1) Crea una cartella chiamata "intro" nella home del vostro user
+2) entra in "intro" e crea un file chiamato immagine1.jpg 
+3) crea una nuova cartella chiamata backup
+4) copia immagine1.jpg nella cartella backup
+
+Esercizio 2.
+1) Nella cartella intro crea un file chiamato README.md
+2) Nella cartella backup copia il file README.md e cambia il nome in README.md.old
+3) Nella cartella intro rinomina il file README.md in README.pdf
+4) Cancella il file README.pdf
+5) Ripristina il file README.md, copiandolo dalla cartella backup
